@@ -50,7 +50,7 @@ const AudioPreview = () => {
           {songs.map((song, index) => (
             <div
               key={index}
-              className='bg-pink relative p-6 rounded-lg shadow-md flex flex-col justify-between w-full max-w-sm lg:max-w-md mx-auto'
+              className='bg-pink relative p-4 rounded-lg shadow-md flex flex-col gap-2 w-full max-w-sm lg:max-w-md mx-auto'
             >
               {/* Song Details */}
               <h3 className='text-lg font-semibold'>{song.title}</h3>
@@ -61,7 +61,7 @@ const AudioPreview = () => {
               </div>
 
               {/* Spotify Embed */}
-              <div className=' h-auto translate-y-4'>
+              <div className='h-auto mt-2'>
                 <iframe
                   style={{ borderRadius: '12px' }}
                   src={song.spotifyEmbed}
@@ -174,7 +174,7 @@ export default AudioPreview
 //           {songs.map((song, index) => (
 //             <div
 //               key={index}
-//               className='bg-pink relative p-6 rounded-lg shadow-md flex flex-col justify-between w-full max-w-sm lg:max-w-md mx-auto'
+//               className='bg-pink relative p-4 rounded-lg shadow-md flex flex-col gap-2 w-full max-w-sm lg:max-w-md mx-auto'
 //             >
 //               {/* Play/Pause Icon */}
 //               <div className='absolute top-4 right-4'>

@@ -329,7 +329,7 @@ const AllMusic = () => {
       <div className='w-full lg:max-w-[80vw]  max-w-[90vw] '>
         {/* Filter Buttons */}
         <div className='mb-10 '>
-          <div className='lg:flex gap-8 lg:w-auto   lg:items-start lg:justify-between grid'>
+          <div className='flex flex-wrap gap-2 lg:gap-8 lg:items-start lg:justify-between'>
             {categories.map(category => (
               <button
                 key={category}
@@ -351,9 +351,9 @@ const AllMusic = () => {
           {filteredSongs.map((song, index) => (
             <div
               key={index}
-              className='bg-pink p-4 rounded-md grid lg:grid-cols-10 grid-cols-8 gap-4 items-center'
+              className='bg-pink p-4 rounded-md flex justify-between items-center lg:grid lg:grid-cols-10 lg:gap-4'
             >
-              <h3 className='lg:col-span-2 col-span-4 text-lg font-semibold'>
+              <h3 className='lg:col-span-2 flex-1 mr-3 line-clamp-2 text-sm lg:text-lg font-semibold'>
                 {song.title}
               </h3>
               <p className='lg:col-span-2 hidden lg:block text-sm'>
@@ -365,7 +365,7 @@ const AllMusic = () => {
               <p className='lg:col-span-2 hidden lg:block text-sm'>
                 Released On: {song.releaseDate}
               </p>
-              <div className='lg:col-span-2 col-span-4 flex justify-end gap-4'>
+              <div className='lg:col-span-2 flex justify-end gap-1 shrink-0'>
                 {Object.entries(song.platforms).map(
                   ([platform, { icon, url }]) => (
                     <a
@@ -373,6 +373,7 @@ const AllMusic = () => {
                       href={url}
                       target='_blank'
                       rel='noopener noreferrer'
+                      className='p-2'
                     >
                       <img
                         src={icon}

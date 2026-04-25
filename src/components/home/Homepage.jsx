@@ -43,13 +43,13 @@ const Homepage = () => {
       </div>
 
       {/* Arrow Section */}
-      <div className="absolute bottom-6 lg:bottom-10 left-1/2 transform -translate-x-1/2">
+      <div className="absolute bottom-6 lg:bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
         <Image
           src="/ICONS/Icons/1x/arrow.png"
           alt="Down Arrow"
-          width={24}
-          height={24}
-          className="w-6 h-6 md:w-6 md:h-6"
+          width={32}
+          height={32}
+          className="w-8 h-8"
         />
       </div>
     </div>

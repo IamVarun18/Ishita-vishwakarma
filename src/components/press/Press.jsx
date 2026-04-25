@@ -1,6 +1,5 @@
 import React from 'react'
 import Link from 'next/link'
-import Image from 'next/image'  // Import Image for optimization
 
 const Press = () => {
   const data = [
@@ -37,14 +36,14 @@ const Press = () => {
       title: 'India Today',
       description: '1st Runner of',
       semiDescription: 'India Got Talent',
-      link: '/india-today'
+      link: '#'
     },
     {
       id: 6,
       title: 'India Today',
       description: 'Ishita Release A',
       semiDescription: 'New Devotional Song',
-      link: '/ishita-song'
+      link: '#'
     }
   ]
 
@@ -54,16 +53,16 @@ const Press = () => {
         <h1 className='font-sans text-5xl text-center font-light'>
           Press & Release
         </h1>
-        <section className='lg:gap-44 flex-col gap-20 flex lg:grid lg:grid-cols-3'>
+        <section className='lg:gap-44 flex-col gap-6 flex lg:grid lg:grid-cols-3'>
           {data.map((item) => (
             <div key={item.id} className='relative w-[90%] h-full m-4'>
               {/* Background Card */}
-              <section className='absolute inset-y-0 left-0 bg-gray-100 z-0 w-full min-w-[300px] h-full -translate-x-5 -translate-y-4'></section>
+              <section className='hidden sm:block absolute inset-y-0 left-0 bg-gray-100 z-0 w-full h-full -translate-x-5 -translate-y-4'></section>
 
               {/* Main Card */}
-              <Link target='blank'
+              <Link target='_blank' rel='noopener noreferrer'
                 href={item.link}
-                className='relative bg-gray-200 hover:bg-pink cursor-pointer transition-all duration-500 shadow-xl border p-8 z-10 flex flex-col justify-center h-full min-w-[300px]'
+                className='relative bg-gray-200 hover:bg-pink active:bg-pink cursor-pointer transition-all duration-500 shadow-xl border p-6 z-10 flex flex-col justify-center h-full'
               >
                 <aside className='flex flex-col gap-20'>
                   <h1 className='text-2xl font-medium font-serif text-center'>
