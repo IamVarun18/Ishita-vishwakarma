@@ -101,8 +101,8 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <div className='fixed inset-0 z-50 flex justify-end'>
-          <div className='w-full bg-pink h-[50%] flex items-center flex-col p-4 rounded-2xl absolute top-0'>
+        <div className='fixed inset-0 z-50 bg-pink overflow-y-auto flex flex-col items-center py-6 px-4'>
+          <div className='w-full flex flex-col items-center flex-1'>
             {/* Close Button */}
             <button
               className='self-end text-white m-4'
@@ -155,7 +155,7 @@ const Navbar = () => {
             </ul>
 
             {/* Social Media Icons for Mobile */}
-            <div className='flex space-x-4 mt-6'>
+            <div className='flex space-x-6 mt-auto pt-10'>
               <Link
                 href='https://www.facebook.com/singer.ishita.official/'
                 target='_blank'

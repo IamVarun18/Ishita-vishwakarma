@@ -53,26 +53,28 @@ const Press = () => {
         <h1 className='font-sans text-5xl text-center font-light'>
           Press & Release
         </h1>
-        <section className='lg:gap-44 flex-col gap-20 flex lg:grid lg:grid-cols-3'>
+        <section className='flex flex-col gap-6 lg:grid lg:grid-cols-3 lg:gap-16'>
           {data.map((item) => (
-            <div key={item.id} className='relative w-[90%] h-full m-4'>
-              {/* Background Card */}
-              <section className='absolute inset-y-0 left-0 bg-gray-100 z-0 w-full min-w-[300px] h-full -translate-x-5 -translate-y-4'></section>
+            <div key={item.id} className='relative w-full'>
+              {/* Background Card — hidden on mobile to prevent overflow */}
+              <section className='hidden sm:block absolute inset-y-0 left-0 bg-gray-100 z-0 w-full h-full -translate-x-4 -translate-y-3'></section>
 
               {/* Main Card */}
-              <Link target='_blank' rel='noopener noreferrer'
+              <Link
+                target='_blank'
+                rel='noopener noreferrer'
                 href={item.link}
-                className='relative bg-gray-200 hover:bg-pink cursor-pointer transition-all duration-500 shadow-xl border p-8 z-10 flex flex-col justify-center h-full min-w-[300px]'
+                className='relative bg-gray-200 hover:bg-pink active:bg-pink cursor-pointer transition-all duration-300 shadow-md border p-6 z-10 flex flex-col justify-center h-full'
               >
-                <aside className='flex flex-col gap-20'>
-                  <h1 className='text-2xl font-medium font-serif text-center'>
+                <aside className='flex flex-col gap-10'>
+                  <h1 className='text-xl font-medium font-serif text-center'>
                     {item.title}
                   </h1>
                   <div>
-                    <p className='text-center text-lg font-medium'>
+                    <p className='text-center text-base font-medium'>
                       {item.description}
                     </p>
-                    <p className='text-center text-lg font-medium'>
+                    <p className='text-center text-base font-medium'>
                       {item.semiDescription}
                     </p>
                   </div>

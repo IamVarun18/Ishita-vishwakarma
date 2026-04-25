@@ -20,10 +20,10 @@
 /* Apply global font and background */
 body {
   font-family: "Poppins", Helvetica, sans-serif !important;
- 
+  color: #000;
+  background-color: #fff;
   margin: 0;
   padding: 0;
-  /* overflow-x: hidden; Prevent horizontal scrolling */
 }
 
 /* Apply font globally to all elements */
@@ -63,6 +63,18 @@ html, body {
 /* Prevent unnecessary overflow in containers */
 .container-overflow-fix {
   overflow: hidden;
+}
+
+/* Scroll fade-in animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.fade-in-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 

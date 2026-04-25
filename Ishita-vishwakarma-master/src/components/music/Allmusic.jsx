@@ -328,12 +328,12 @@ const AllMusic = () => {
     <div className='min-h-screen bg-white flex justify-center items-start mt-16 py-16'>
       <div className='w-full lg:max-w-[80vw]  max-w-[90vw] '>
         {/* Filter Buttons */}
-        <div className='mb-10 '>
-          <div className='lg:flex gap-8 lg:w-auto   lg:items-start lg:justify-between grid'>
+        <div className='mb-8'>
+          <div className='flex flex-wrap gap-2 lg:gap-8 lg:w-auto lg:items-start lg:justify-between'>
             {categories.map(category => (
               <button
                 key={category}
-                className={`py-2 w-full px-6 rounded-md font-semibold text-base ${
+                className={`py-2 px-4 lg:px-6 rounded-md font-semibold text-sm lg:text-base active:scale-95 transition-transform ${
                   filter === category
                     ? 'bg-red text-white'
                     : 'border border-red text-red'
@@ -347,13 +347,13 @@ const AllMusic = () => {
         </div>
 
         {/* Song List */}
-        <div className='flex flex-col gap-4'>
+        <div className='flex flex-col gap-3'>
           {filteredSongs.map((song) => (
             <div
               key={song.title}
-              className='bg-pink p-4 rounded-md grid lg:grid-cols-10 grid-cols-8 gap-4 items-center'
+              className='bg-pink p-3 lg:p-4 rounded-md flex justify-between items-center lg:grid lg:grid-cols-10 lg:gap-4'
             >
-              <h3 className='lg:col-span-2 col-span-4 text-lg font-semibold'>
+              <h3 className='lg:col-span-2 text-sm lg:text-lg font-semibold flex-1 mr-3 line-clamp-2 leading-snug'>
                 {song.title}
               </h3>
               <p className='lg:col-span-2 hidden lg:block text-sm'>
@@ -365,7 +365,7 @@ const AllMusic = () => {
               <p className='lg:col-span-2 hidden lg:block text-sm'>
                 Released On: {song.releaseDate}
               </p>
-              <div className='lg:col-span-2 col-span-4 flex justify-end gap-4'>
+              <div className='lg:col-span-2 flex justify-end gap-1 shrink-0'>
                 {Object.entries(song.platforms).map(
                   ([platform, { icon, url }]) => (
                     <a
@@ -373,11 +373,12 @@ const AllMusic = () => {
                       href={url}
                       target='_blank'
                       rel='noopener noreferrer'
+                      className='p-2'
                     >
                       <img
                         src={icon}
                         alt={platform}
-                        className='w-8 h-8 lg:w-6 lg:h-6'
+                        className='w-6 h-6'
                       />
                     </a>
                   )
