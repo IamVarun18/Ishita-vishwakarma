@@ -23,7 +23,7 @@ const ContactForm = ({ asPage = false }) => {
     event.preventDefault()
     const form = event.currentTarget
     if (!ACCESS_KEY) {
-      setResult({ ok: false, text: 'The form is not available right now. Please email us instead.' })
+      setResult({ ok: false, text: 'The form is not available right now. Please email me instead.' })
       return
     }
     setIsSubmitting(true)
@@ -47,7 +47,7 @@ const ContactForm = ({ asPage = false }) => {
         setResult({ ok: false, text: data.message || 'Something went wrong. Please try again.' })
       }
     } catch {
-      setResult({ ok: false, text: 'Could not send your message. Please try again or email us.' })
+      setResult({ ok: false, text: 'Could not send your message. Please try again or email me.' })
     }
     setIsSubmitting(false)
   }
@@ -58,7 +58,7 @@ const ContactForm = ({ asPage = false }) => {
         <div>
           <p className='eyebrow'>Get in touch</p>
           <Heading className='heading mt-3 md:max-lg:!text-4xl'>Let&apos;s make music together</Heading>
-          <p className='mt-4 text-brown/70'>For shows, collaborations and business queries, write to us directly or use the form.</p>
+          <p className='mt-4 text-brown/70'>For collaborations and business queries, write to me directly or use the form.</p>
           <dl className='mt-6 space-y-3'>
             {contacts.map(({ label, value, href }) => (
               <div key={label}>

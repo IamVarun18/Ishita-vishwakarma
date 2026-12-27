@@ -47,6 +47,6 @@ export const contacts = [
   { label: 'Collaborations', value: 'singer.ishita.official@gmail.com', href: 'mailto:singer.ishita.official@gmail.com' },
 ]
 
-// Upcoming shows. While this is empty the site shows a booking banner instead. Example entry:
+// Upcoming shows. While this is empty the site shows a "follow me" banner instead. Example entry:
 // { date: '14 Feb 2027', title: 'Live in Concert', venue: 'Venue name, City', link: 'https://tickets...' }
 export const shows = []

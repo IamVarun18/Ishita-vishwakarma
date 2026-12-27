@@ -1,6 +1,8 @@
-import Link from 'next/link'
+import { FaInstagram, FaYoutube } from 'react-icons/fa'
 import FadeIn from '@/components/global/FadeIn'
-import { shows } from '@/data/site'
+import { shows, socials, YOUTUBE_CHANNEL } from '@/data/site'
+
+const instagram = socials.find(({ id }) => id === 'instagram').href
 
 const Shows = () => (
   <section className='on-dark section bg-red text-white'>
@@ -20,11 +22,11 @@ const Shows = () => (
         </>
       ) : (
         <div className='flex flex-col lg:flex-row lg:items-center justify-between gap-8'>
-          <div>
-            <h2 className='heading'>Bring Ishita to your stage</h2>
-            <p className='mt-3 lg:text-lg'>Concerts, festivals, weddings and corporate events.</p>
+          <h2 className='heading'>Be part of my musical journey</h2>
+          <div className='flex flex-wrap gap-3 shrink-0'>
+            <a href={YOUTUBE_CHANNEL} target='_blank' rel='noopener noreferrer' className='button gap-2 bg-white text-red hover:bg-lightpink'><FaYoutube className='h-5 w-5' aria-hidden='true' />YouTube</a>
+            <a href={instagram} target='_blank' rel='noopener noreferrer' className='button gap-2 bg-white text-red hover:bg-lightpink'><FaInstagram className='h-5 w-5' aria-hidden='true' />Instagram</a>
           </div>
-          <Link href='/contact' className='button bg-white text-red hover:bg-lightpink shrink-0 self-start lg:self-auto'>Book a Show</Link>
         </div>
       )}
     </FadeIn>

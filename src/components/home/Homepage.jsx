@@ -19,7 +19,7 @@ const Homepage = () => (
       </p>
       <div className='mt-6 lg:mt-8 flex flex-wrap gap-3'>
         <Link href='/music' className='button button-primary'>Listen Now</Link>
-        <Link href='/contact' className='button button-light'>Book a Show</Link>
+        <Link href='/contact' className='button button-light'>Get in Touch</Link>
       </div>
     </div>
   </section>

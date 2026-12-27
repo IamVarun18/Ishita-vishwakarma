@@ -13,7 +13,7 @@ const Footer = () => (
     <div className='wrap grid grid-cols-2 md:grid-cols-[2fr_1fr_1fr] gap-10'>
       <div className='col-span-2 md:col-span-1'>
         <img src='/logo.svg' alt='Ishita Music' width={188} height={100} className='h-14 w-auto' />
-        <p className='mt-4 text-white/70 max-w-xs'>Singer and performer. Winner of Sa Re Ga Ma Pa, 1st Runner Up on India&apos;s Got Talent.</p>
+        <p className='mt-4 text-white/70 max-w-xs'>Winner of Sa Re Ga Ma Pa, 1st Runner Up on India&apos;s Got Talent.</p>
         <SocialLinks className='mt-3 -ml-3' />
       </div>
       <div>
