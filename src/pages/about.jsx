@@ -6,7 +6,7 @@ import { Aboutfront, ContactForm, Indiagt, Winner } from '@/components';
 
 const About = () => {
   return (
-    <PublicLayout>
+    <PublicLayout title='About | Ishita Vishwakarma'>
       <Aboutfront />
       <Winner />
       <Indiagt/>

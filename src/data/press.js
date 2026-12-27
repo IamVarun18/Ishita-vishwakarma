@@ -1,0 +1,6 @@
+export const pressItems = [
+  { pub: 'Times of India', headline: "Badshah Weeps as Contestant Sings Lata's Classic", detail: 'Shilpa Shetty joins on stage', link: 'https://timesofindia.indiatimes.com/tv/news/hindi/badshah-weeps-after-indias-got-talent-contestant-sings-lata-mangeshkars-tu-jahaan-jaahan-chalega-beautifully-shilpa-shetty-hugs-her-on-stage/articleshow/88867747.cms' },
+  { pub: 'Times of India', headline: 'Singing for Shah Rukh Khan Was a Dream Come True', detail: 'Ishita on a moment to remember', link: 'https://timesofindia.indiatimes.com/videos/tv/hindi/sa-re-ga-ma-pa-winner-ishita-vishwakarma-singing-in-front-of-shah-rukh-khan-was-a-dream-come-true-moment/videoshow/67712363.cms' },
+  { pub: 'India Today', headline: 'Sa Re Ga Ma Pa Winner: Who Is Ishita Vishwakarma?', detail: 'Lesser-known facts, unseen pics and videos', link: 'https://www.indiatoday.in/television/reality-tv/story/sa-re-ga-ma-pa-winner-who-is-ishita-vishwakarma-lesser-known-facts-unseen-pics-and-videos-1440752-2019-01-28' },
+  { pub: 'DNA', headline: "Ishita Vishwakarma's 7 Best Performances", detail: 'Highlights from the Sa Re Ga Ma Pa winner', link: 'https://www.dnaindia.com/television/photo-gallery-watch-sa-re-ga-ma-pa-2018-winner-ishita-vishwakarma-s-7-best-performances-2712953/ishita-vishwakarma-2712954' },
+]

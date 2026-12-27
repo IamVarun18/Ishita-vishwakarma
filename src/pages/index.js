@@ -1,9 +1,12 @@
 import {
   AboutMe,
   ContactForm,
+  Gallery,
   Homepage,
   Musiclib,
-  Upcoming,
+  Shows,
+  PopularReleases,
+  Videos,
 } from "@/components";
 
 import PublicLayout from "@/layouts/public";
@@ -13,8 +16,11 @@ const Index = () => {
     <PublicLayout>
       <Homepage />
       <AboutMe />
+      <PopularReleases />
       <Musiclib />
-      <Upcoming />
+      <Videos />
+      <Gallery />
+      <Shows />
       <ContactForm />
     </PublicLayout>
   );

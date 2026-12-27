@@ -1,23 +1,25 @@
 import Link from 'next/link'
+import FadeIn from '@/components/global/FadeIn'
+import { photo, photoSrcSet, photos } from '@/data/site'
 
-const AboutMe = () => {
-  return (
-    <div className='lg:h-screen h-auto w-full flex justify-center lg:items-center overflow-x-hidden py-16 lg:py-0'>
-      <div className='w-[90%] lg:w-[80%] lg:h-[75%] flex flex-col lg:flex-row justify-center items-center lg:items-start gap-8 lg:gap-0'>
-        <div className='h-56 w-56 lg:h-[90%] lg:w-auto lg:flex-auto relative flex justify-center lg:justify-normal shrink-0'>
-          <div className='w-full h-full overflow-hidden lg:absolute lg:inset-y-10 lg:inset-x-[-70px] z-10'>
-            <img className='w-full h-full object-cover drop-shadow-xl lg:relative lg:translate-x-6 lg:translate-y-6' src='https://ik.imagekit.io/zftwymhqf/main%20images/IMG_0549.JPG?updatedAt=1736441531809' alt='Ishita Vishwakarma' />
-          </div>
+const AboutMe = () => (
+  <section className='section bg-white'>
+    <div className='wrap grid md:grid-cols-[1fr_1.3fr] gap-10 md:gap-12 lg:gap-20 items-center'>
+      <FadeIn className='relative'>
+        <div className='absolute inset-0 translate-x-3 translate-y-3 lg:translate-x-4 lg:translate-y-4 rounded-3xl bg-pink' />
+        <img src={photo(photos.portrait, 800)} srcSet={photoSrcSet(photos.portrait, [600, 900, 1300])} sizes='(min-width: 768px) 60vw, 150vw' alt='Ishita Vishwakarma performing' loading='lazy' className='relative w-full aspect-[4/5] object-cover object-[58%_center] rounded-3xl' />
+      </FadeIn>
+      <FadeIn delay={150}>
+        <h2 className='heading'>About Me</h2>
+        <p className='mt-6 lg:text-xl leading-relaxed'>Namaste! I’m Ishita Vishwakarma, an Indian singer, playback artist and live performer.</p>
+        <div className='mt-4 space-y-4 leading-relaxed text-brown/70'>
+          <p>My musical journey has been filled with beautiful milestones, beginning with winning Zee TV’s Sa Re Ga Ma Pa 2019 and becoming the 1st Runner-Up of Sony TV’s India’s Got Talent 2022.</p>
+          <p>Affectionately known as “Chhoti Lata Ji,” I feel blessed to celebrate the timeless legacy of Lata Mangeshkar Ji through my performances across India and internationally.</p>
         </div>
-        <div className='flex flex-col gap-4 lg:basis-2/3 lg:h-full justify-center'>
-          <h1 className='text-red text-4xl lg:text-8xl lg:font-normal lg:px-8'>About Me</h1>
-          <p className='lg:px-8 text-base lg:text-2xl'>Hey there, Music lovers! Welcome to my World, where every note tells a story and every melody connects hearts. I&apos;m Ishita Vishwakarma, the proud winner of Zee TV&apos;s Sa Re Ga Ma Pa 2019.</p>
-          <p className='lg:px-8 text-sm lg:text-xl'>My musical path has led me to incredible milestones — from collaborating with Arijit Singh on Pyar Hai Toh Hai (2023) to being honored as the Brand Ambassador of Lado Abhiyan and receiving the esteemed DHRUV Tara Award.</p>
-          <Link href='/about'><span className='lg:px-8 underline text-sm lg:text-base cursor-pointer'>Learn more</span></Link>
-        </div>
-      </div>
+        <Link href='/about' className='text-link mt-4'>Read my story</Link>
+      </FadeIn>
     </div>
-  )
-}
+  </section>
+)
 
 export default AboutMe

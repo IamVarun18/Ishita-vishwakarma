@@ -1,15 +1,13 @@
-import { ContactForm, Press, PressHome } from '@/components'
-
+import { ContactForm, Press } from '@/components'
 import PublicLayout from '@/layouts/public'
 
-const press = () => {
+const PressPage = () => {
   return (
-    <PublicLayout>
-      <PressHome />
+    <PublicLayout title='Press | Ishita Vishwakarma'>
       <Press />
       <ContactForm />
     </PublicLayout>
   )
 }
 
-export default press
+export default PressPage

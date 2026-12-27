@@ -1,68 +1,54 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Root variables for light and dark modes */
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-/* Apply global font and background */
 body {
-  font-family: "Poppins", Helvetica, sans-serif !important;
-  color: #000; background-color: #fff;
-  margin: 0;
-  padding: 0;
-  /* overflow-x: hidden; Prevent horizontal scrolling */
+  color: #260609;
+  background-color: #fff;
+  overflow-x: hidden;
 }
 
-/* Apply font globally to all elements */
-* {
-  font-family: "Poppins", Helvetica, sans-serif !important;
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box; /* Include padding and borders in element width/height */
-}
-
-/* Ensure images and media are responsive */
-img, video, iframe {
-  max-width: 100%;
-  height: auto;
-  display: block; /* Prevent inline gaps for images */
-}
-
-/* Reset specific elements */
-html, body {
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden; /* Prevents layout overflow */
-}
-
-/* Debugging class for development - optional */
-.debug {
-  border: 1px solid red; /* Helps identify layout issues */
-}
-
-/* Utilities for better text balance */
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+@layer components {
+  .section {
+    @apply px-5 md:px-10 lg:px-12 py-14 md:py-16 lg:py-24;
+  }
+  .wrap {
+    @apply w-full max-w-6xl mx-auto;
+  }
+  .eyebrow {
+    @apply text-[13px] lg:text-sm font-semibold uppercase tracking-[0.14em] lg:tracking-[0.2em] text-red;
+  }
+  .heading {
+    @apply font-serif lining-nums font-semibold text-4xl md:text-5xl lg:text-6xl leading-tight;
+  }
+  .button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 font-medium transition-colors duration-300;
+  }
+  .button-primary {
+    @apply bg-red text-white hover:bg-darkred;
+  }
+  .button-light {
+    @apply border border-white/70 text-white hover:bg-white hover:text-brown;
+  }
+  .panel {
+    @apply rounded-2xl bg-white shadow-md hover:shadow-xl transition-shadow duration-300;
+  }
+  .text-link {
+    @apply inline-flex items-center min-h-[44px] font-medium text-red underline underline-offset-4 hover:text-darkred;
   }
 }
 
-/* Prevent unnecessary overflow in containers */
-.container-overflow-fix {
-  overflow: hidden;
+:focus-visible {
+  outline: 2px solid #d00139;
+  outline-offset: 3px;
+}
+
+.on-dark :focus-visible {
+  outline-color: #fff;
 }
 
 .fade-in {
@@ -70,8 +56,19 @@ html, body {
   transform: translateY(24px);
   transition: opacity 0.65s ease, transform 0.65s ease;
 }
+
 .fade-in-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .fade-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

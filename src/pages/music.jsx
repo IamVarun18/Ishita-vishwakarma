@@ -3,7 +3,7 @@ import PublicLayout from '@/layouts/public'
 
 const Music = () => {
   return (
-    <PublicLayout>
+    <PublicLayout title='Music | Ishita Vishwakarma'>
       <MusicMain/>
       <Allmusic />
       <AudioPreview />

@@ -1,13 +1,12 @@
 import { ContactForm } from '@/components'
 import PublicLayout from '@/layouts/public'
-import React from 'react'
 
-const contact = () => {
+const Contact = () => {
   return (
-   <PublicLayout>
-    <ContactForm/>
-   </PublicLayout>
+    <PublicLayout title='Contact | Ishita Vishwakarma'>
+      <ContactForm asPage />
+    </PublicLayout>
   )
 }
 
-export default contact
+export default Contact

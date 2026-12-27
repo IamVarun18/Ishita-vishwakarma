@@ -15,12 +15,17 @@ module.exports = {
         brown: "#260609",
         beige: "#F09F74",
         red: "#D00139",
+        darkred: "#A3002C",
         instagram: "#bc2a8d",
         twitter: "#1da1f2",
         linkedin: "#0077b5",
         pinterest: "#E60023",
         whatsapp: "#25d366",
         black: "#000000",
+      },
+      fontFamily: {
+        sans: ["var(--font-poppins)", "Helvetica", "sans-serif"],
+        serif: ["var(--font-playfair)", "Georgia", "serif"],
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
