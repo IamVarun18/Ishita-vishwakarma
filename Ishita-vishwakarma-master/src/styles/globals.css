@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Root variables for light and dark modes */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* Apply global font and background */
+body {
+  font-family: "Poppins", Helvetica, sans-serif !important;
+  color: #000;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Apply font globally to all elements */
+* {
+  font-family: "Poppins", Helvetica, sans-serif !important;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Include padding and borders in element width/height */
+}
+
+/* Ensure images and media are responsive */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block; /* Prevent inline gaps for images */
+}
+
+/* Reset specific elements */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Prevents layout overflow */
+}
+
+/* Debugging class for development - optional */
+.debug {
+  border: 1px solid red; /* Helps identify layout issues */
+}
+
+/* Utilities for better text balance */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Prevent unnecessary overflow in containers */
+.container-overflow-fix {
+  overflow: hidden;
+}
+
+/* Scroll fade-in animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.fade-in-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
